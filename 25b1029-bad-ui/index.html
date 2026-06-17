@@ -1,0 +1,175 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>☀️Brightness Control - Premium </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="header">
+    <h2 style="color: white; ">☀️Brightness Control - Premium</h2>
+    <div class="right">
+        <h3 style="color: white;cursor: pointer;" id="home">Home</h3>
+        <h3 style="color: white;cursor: pointer;">Features</h3>
+        <h3 style="color: white;cursor: pointer;" id="contact">Contact</h3>
+        <div class="subscription_container" id="sub" style="cursor: pointer;">
+            <h3 style="color: white;">Subscribe</h3>
+        </div>
+    </div>
+    </div>
+    <h1 style="color: white; position: absolute; top: 60px; left:200px;">Take CoNtROL </h1>
+    <h1 style="color: white; position: absolute; top: 100px;left: 290px;">of your BrIgHtNeSs</h1>
+    <div class="changecontainers">
+        <div class="changecontainer" id="decrease">
+            <h2 style="color: white;">Increase the brightness </h2>
+
+        </div>
+        <div class="changecontainer">
+            <h2 style="color: white;">Decrease the brightness</h2>
+            
+        </div>
+    </div>
+    <div class="subscription" id="subsc">
+        <h3>👑 Subscribe to our premium account for more advanced access</h3>
+    </div>
+    <div id="doyou" class="hidden">
+        <h4 style="position: relative; top: 50px;">Do you really want to decrease the brightness?</h4>
+        <button id="No" class="custom-button" style="position: relative; top: 50px;">Yes</button>
+        <button id="Yes" class="custom-button" style="position: relative; top: 50px;">No</button>
+    </div>
+    <div id="doyoureally" class="hidden">
+        <h4 style="position: relative; top: 50px;">Are you sure about decreasing the brightness?</h4>
+        <button id="No2" class="custom-button" style="position: relative; top: 50px;">Yes</button>
+        <button id="Yes2" class="custom-button" style="position: relative; top: 50px;">No</button>
+    </div>
+    <div class="terms" id="term">
+        <h3>TERMS OF SERVICE & VISUAL ASSAULT AGREEMENT</h3>
+<p>Version 4.2.0 (Updated until we change our minds in 5 minutes) <br>
+1. THE "RETINAL DAMAGE" CLAUSE<br>
+By scrolling past this sentence, you acknowledge that our website's interface is brighter than a collapsing supernova. You hereby waive your right to healthy retinas, a peaceful browsing experience, and a normal sleep cycle. If your device melts through your desk, that sounds like a "you" problem.<br>
+2. DATA HARVESTING (WE WANT EVERYTHING)<br>
+We respect your privacy, which is why we’ve decided to take care of it for you. By clicking "Accept" (or accidentally clicking anywhere within a 5-mile radius of the button), you grant us the rights to:<br>
+Your browsing history from 2012.<br>
+Your childhood dog's maiden name.<br>
+The unspoken thoughts you have at 3:00 AM while staring at our blindingly white home page.<br>
+Full ownership of your firstborn child, or your current Netflix password—whichever is more valuable.<br>
+3. THE UN-NAVIGABLE MAZE WARRANTY<br>
+This website is provided on an "As-Is, Good Luck, Buddy" basis. We do not guarantee that our buttons actually do what they say. In fact, we purposefully engineered the "Close Window" button to just open three more pop-ups about cryptocurrency and localized singles in your area.<br>
+4. INDEMNIFICATION AGAINST COMPLAINING<br>
+If you experience frustration, rage-quitting, or the sudden urge to throw your laptop into a large body of water, you agree to indemnify, defend, and hold us harmless. You are legally forbidden from leaving a bad review. If you do, our CEO will personally show up to your house and turn your physical bedroom lights on and off rapidly while you try to sleep.<br>
+5. THE DOUBLE-NEGATIVE PARADOX<br>
+To move forward, you must check the box below. But beware: checking the box means you disagree to not accept the refusal of our terms. Leaving it unchecked means you have signed over your soul. Clicking the "Cancel" button actually fast-forwards you to the end of the game, but the button is invisible and moves 20 pixels to the left every time your mouse approaches it.<br>
+CHOOSE WISELY:<br>
+[ ] I DO NOT WISH TO NOT UN-ACCEPT THESE TERMS. (Checking this turns the screen 40% brighter)<br>
+[ ] I SURRENDER MY SOUL AND MY VISION. (Checking this opens a chat window with a bot named "Gary" who will not leave you alone)</p>
+<div class="custom-button" id="accepted">I DO NOT WISH TO NOT UN-ACCEPT THESE TERMS.</div>
+<div class="custom-button" id="notaccpeted">I SURRENDER MY SOUL AND MY VISION.</div>
+</div>
+<div class="chat" id="chatwin">
+    <h2>Chat Window</h2>
+    <p>Hi I am Gary,your ai agent to guide you through the website.<br></p>
+   
+    <form id="myForm2">
+    <label for="userInput2">Type your message:</label>
+    <input type="text" id="userInput2" placeholder="Type your querries  here...">
+    <button type="submit">Send Reply</button>
+</form>
+</div>
+<div class="chat" id="chathid">
+    <h2>Chat Window</h2>
+    <p id="bot">Hi I am Gary,your ai agent to guide you through the website.Whats the problem with our terms and conditions 😑<br></p>
+<form id="myForm">
+    <label for="userInput">Type your message:</label>
+    <input type="text" id="userInput" placeholder="Type your querries  here...">
+    <button type="submit">Send Reply</button>
+</form>
+<div class="custom-button" id="accepted2">I DO NOT WISH TO NOT UN-ACCEPT THESE TERMS.</div>
+</div>
+<div class="chat" id="captcha">
+<h3>Prove me that you are not bot (We offerhigh security checks so we cant beleive you)</h3>
+<form id="myForm3">
+    <label for="userInput" id="youbot">Say me who is the president of USA ?:</label>
+    <input type="text" id="userInput3" placeholder="Only last name">
+    <button type="submit">Send Reply</button>
+</form>
+<div style="background-color : blue; width: 200px; position: relative; left: 196px; top:10px; border-radius: 5px;cursor: pointer;">
+    <p id="closeddd">I accept I am a Bot</p>
+</div>
+</div>
+
+
+<div class="brightness-card" id="adj">
+    <div class="card-header">
+        <div class="icon">✓</div>
+
+        <div>
+            <h2>Congrats! 🎉</h2>
+            <p>Now you can change your protected brightness.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="slider-section">
+        <div class="label-row">
+            <label>Drag the slider :</label>
+         
+        </div>
+
+        <input type="range" min="0" max="100" value="30" id="myRange" style="transform: rotate(180deg);">
+
+        <div class="slider-values">
+            <span>0</span>
+            <span>25</span>
+            <span>50</span>
+            <span>75</span>
+            <span>100</span>
+        </div>
+    </div>
+  <p id="trollComment" style="font-style: italic; color: #ff00cc; text-align: center; font-weight: bold;"></p>
+
+    <div class="value-box">
+        <div>
+            <p>Current Value</p>
+            <h1 id="rangeValue">30</h1>
+        </div>
+
+        <button id="reset">↻ Reset</button>
+    </div>
+     <div class="value-box">
+        <h2>Remaining Brightness Credits</h2>
+        <h1 id="credits">1000</h1>
+    </div>
+    <div >
+        <p id="creditbal" style="color: red; text-align: center;"></p>
+    </div>
+    <div class="value-box2">
+        <button id="confirm">Update</button>
+    </div>
+  
+</div>
+<div class="brightness-card" id="reason">
+    <h2>Why do you want to chnage the brightness?</h2>
+    <form id="myForm4">
+    <label for="userInput" id="whyreason">why:</label>
+    <input type="text" id="userInput4" placeholder="Reason ">
+    <button type="submit">Send Reply</button>
+</form>
+</div>
+<div id="loadingOverlay" class="loading-screen" style="display: none;">
+    <div class="spinner"></div>
+    <h2>The brightness is getting updated.</h2>
+    <h5>For faster updating time buy our subscription .</h5>
+    <p>Please do not close your browser. Time remaining: <span id="countdown"></span></p>
+</div>
+<div id="insuf" class="brightness-card" style="top:37%;height: 200px;" >
+    <div class="icon"   id="closex"style="width: 30px; height: 30px;font-size: 10px;position: relative; left: 750px;">x</div>
+
+    <h2>You have insufficient brightness credits to update the brightness</h2>
+    <div class="subscription" id="subsc2" style="top: 70%; left: 80px; width: 700px;">
+        <h3>Subscribe to our premium account for more advanced access</h3>
+    </div>
+    <div class="icon" id="close" style="width: 30px; height: 30px;font-size: 10px; position: relative ; top: 49%; cursor: pointer;" >✓</div>
+</div>
+ <script src="script.js"></script>
+ </body>
